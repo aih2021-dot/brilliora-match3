@@ -1,0 +1,308 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "title_key": "level.1.title",
+      "subtitle_key": "level.1.subtitle",
+      "moves": 22,
+      "colors": 6,
+      "target_score": 9000,
+      "star_thresholds": [9000, 13000, 17000],
+      "objectives": [
+        { "type": "score", "target": 9000 },
+        { "type": "clear_blockers", "target": 10 }
+      ],
+      "blockers_map": [
+        "00011000",
+        "00122100",
+        "00122100",
+        "00011000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "items_to_spawn": 0,
+      "item_columns": []
+    },
+    {
+      "id": 2,
+      "title_key": "level.2.title",
+      "subtitle_key": "level.2.subtitle",
+      "moves": 24,
+      "colors": 6,
+      "target_score": 12000,
+      "star_thresholds": [12000, 17000, 22000],
+      "objectives": [
+        { "type": "score", "target": 12000 },
+        { "type": "clear_blockers", "target": 18 }
+      ],
+      "blockers_map": [
+        "01100110",
+        "12211221",
+        "21111112",
+        "01111110",
+        "01111110",
+        "21111112",
+        "12211221",
+        "01100110"
+      ],
+      "items_to_spawn": 0,
+      "item_columns": []
+    },
+    {
+      "id": 3,
+      "title_key": "level.3.title",
+      "subtitle_key": "level.3.subtitle",
+      "moves": 20,
+      "colors": 6,
+      "target_score": 11000,
+      "star_thresholds": [11000, 15000, 20500],
+      "objectives": [
+        { "type": "score", "target": 11000 },
+        { "type": "collect_items", "target": 3 }
+      ],
+      "blockers_map": [
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000",
+        "00000000"
+      ],
+      "items_to_spawn": 3,
+      "item_columns": [2, 5]
+    },
+    {
+      "id": 4,
+      "title_key": "level.4.title",
+      "subtitle_key": "level.4.subtitle",
+      "moves": 24,
+      "colors": 7,
+      "target_score": 15000,
+      "star_thresholds": [15000, 21000, 28000],
+      "objectives": [
+        { "type": "score", "target": 15000 },
+        { "type": "clear_blockers", "target": 20 }
+      ],
+      "blockers_map": [
+        "20011002",
+        "02111120",
+        "01122110",
+        "01211210",
+        "01211210",
+        "01122110",
+        "02111120",
+        "20011002"
+      ],
+      "items_to_spawn": 0,
+      "item_columns": []
+    },
+    {
+      "id": 5,
+      "title_key": "level.5.title",
+      "subtitle_key": "level.5.subtitle",
+      "moves": 26,
+      "colors": 7,
+      "target_score": 16500,
+      "star_thresholds": [16500, 23000, 30500],
+      "objectives": [
+        { "type": "score", "target": 16500 },
+        { "type": "collect_items", "target": 4 },
+        { "type": "clear_blockers", "target": 12 }
+      ],
+      "blockers_map": [
+        "00022000",
+        "00022000",
+        "00111100",
+        "01100110",
+        "01100110",
+        "00111100",
+        "00022000",
+        "00022000"
+      ],
+      "items_to_spawn": 4,
+      "item_columns": [1, 3, 4, 6]
+    },
+    {
+      "id": 6,
+      "title_key": "level.6.title",
+      "subtitle_key": "level.6.subtitle",
+      "moves": 23,
+      "colors": 7,
+      "target_score": 18500,
+      "star_thresholds": [18500, 25000, 32500],
+      "objectives": [
+        { "type": "score", "target": 18500 },
+        { "type": "clear_blockers", "target": 24 }
+      ],
+      "blockers_map": [
+        "22200222",
+        "21111112",
+        "20111102",
+        "00111100",
+        "00111100",
+        "20111102",
+        "21111112",
+        "22200222"
+      ],
+      "items_to_spawn": 0,
+      "item_columns": []
+    },
+    {
+      "id": 7,
+      "title_key": "level.7.title",
+      "subtitle_key": "level.7.subtitle",
+      "moves": 22,
+      "colors": 7,
+      "target_score": 19500,
+      "star_thresholds": [19500, 26500, 34000],
+      "objectives": [
+        { "type": "score", "target": 19500 },
+        { "type": "collect_items", "target": 5 }
+      ],
+      "blockers_map": [
+        "00000000",
+        "00111100",
+        "00100100",
+        "00100100",
+        "00100100",
+        "00100100",
+        "00111100",
+        "00000000"
+      ],
+      "items_to_spawn": 5,
+      "item_columns": [0, 2, 4, 6, 7]
+    },
+    {
+      "id": 8,
+      "title_key": "level.8.title",
+      "subtitle_key": "level.8.subtitle",
+      "moves": 24,
+      "colors": 7,
+      "target_score": 22500,
+      "star_thresholds": [22500, 30000, 38000],
+      "objectives": [
+        { "type": "score", "target": 22500 },
+        { "type": "clear_blockers", "target": 26 },
+        { "type": "collect_items", "target": 3 }
+      ],
+      "blockers_map": [
+        "22000022",
+        "21100112",
+        "01111110",
+        "00122100",
+        "00122100",
+        "01111110",
+        "21100112",
+        "22000022"
+      ],
+      "items_to_spawn": 3,
+      "item_columns": [1, 4, 6]
+    },
+    {
+      "id": 9,
+      "title_key": "level.9.title",
+      "subtitle_key": "level.9.subtitle",
+      "moves": 25,
+      "colors": 7,
+      "target_score": 24500,
+      "star_thresholds": [24500, 32500, 40500],
+      "objectives": [
+        { "type": "score", "target": 24500 },
+        { "type": "clear_blockers", "target": 28 }
+      ],
+      "blockers_map": [
+        "20211202",
+        "02122120",
+        "21200212",
+        "12000021",
+        "12000021",
+        "21200212",
+        "02122120",
+        "20211202"
+      ],
+      "items_to_spawn": 0,
+      "item_columns": []
+    },
+    {
+      "id": 10,
+      "title_key": "level.10.title",
+      "subtitle_key": "level.10.subtitle",
+      "moves": 22,
+      "colors": 7,
+      "target_score": 25500,
+      "star_thresholds": [25500, 33500, 42000],
+      "objectives": [
+        { "type": "score", "target": 25500 },
+        { "type": "collect_items", "target": 6 }
+      ],
+      "blockers_map": [
+        "00022000",
+        "00111100",
+        "01111110",
+        "02100120",
+        "02100120",
+        "01111110",
+        "00111100",
+        "00022000"
+      ],
+      "items_to_spawn": 6,
+      "item_columns": [1, 2, 3, 4, 5, 6]
+    },
+    {
+      "id": 11,
+      "title_key": "level.11.title",
+      "subtitle_key": "level.11.subtitle",
+      "moves": 24,
+      "colors": 7,
+      "target_score": 27000,
+      "star_thresholds": [27000, 35500, 44000],
+      "objectives": [
+        { "type": "score", "target": 27000 },
+        { "type": "clear_blockers", "target": 30 },
+        { "type": "collect_items", "target": 4 }
+      ],
+      "blockers_map": [
+        "22200222",
+        "21111112",
+        "21122112",
+        "00111100",
+        "00111100",
+        "21122112",
+        "21111112",
+        "22200222"
+      ],
+      "items_to_spawn": 4,
+      "item_columns": [0, 3, 4, 7]
+    },
+    {
+      "id": 12,
+      "title_key": "level.12.title",
+      "subtitle_key": "level.12.subtitle",
+      "moves": 24,
+      "colors": 7,
+      "target_score": 29500,
+      "star_thresholds": [29500, 38500, 47000],
+      "objectives": [
+        { "type": "score", "target": 29500 },
+        { "type": "clear_blockers", "target": 32 },
+        { "type": "collect_items", "target": 5 }
+      ],
+      "blockers_map": [
+        "22211222",
+        "21111112",
+        "21100112",
+        "11000011",
+        "11000011",
+        "21100112",
+        "21111112",
+        "22211222"
+      ],
+      "items_to_spawn": 5,
+      "item_columns": [1, 2, 4, 5, 6]
+    }
+  ]
+}

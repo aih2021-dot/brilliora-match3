@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+Build/*
+!Build/Brilliora/
+!Build/Brilliora/**
+!Build/menu_preview.png
+!Build/level_select_preview.png
+!Build/gameplay_preview.png

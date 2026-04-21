@@ -1,0 +1,9 @@
+{
+  "language": "system",
+  "theme": "fantasy",
+  "sound_enabled": true,
+  "music_enabled": true,
+  "fullscreen": false,
+  "resolution": [1600, 900],
+  "reduced_motion": false
+}

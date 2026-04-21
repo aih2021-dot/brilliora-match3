@@ -1,0 +1,15 @@
+[project]
+name = "brilliora"
+version = "1.0.0"
+description = "Premium offline Match-3 desktop game for Windows."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "pygame-ce>=2.5.7",
+  "Pillow>=11.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [
+  "src",
+]

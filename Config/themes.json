@@ -1,0 +1,54 @@
+{
+  "fantasy": {
+    "label_key": "theme.fantasy",
+    "description_key": "theme.fantasy.desc",
+    "background": "Assets/generated/backgrounds/fantasy_bg.png",
+    "tile_dir": "Assets/generated/tiles/fantasy",
+    "ui_texture": "Assets/generated/ui/fantasy_ui.png",
+    "accent": "#d7b56d",
+    "accent_soft": "#7050bf",
+    "panel_fill": "#1d1536",
+    "panel_edge": "#f2d7a3",
+    "grid_glow": "#9f7fff",
+    "particle_colors": ["#ffd86f", "#c38cff", "#72d6ff", "#fff4c2"]
+  },
+  "candy": {
+    "label_key": "theme.candy",
+    "description_key": "theme.candy.desc",
+    "background": "Assets/generated/backgrounds/candy_bg.png",
+    "tile_dir": "Assets/generated/tiles/candy",
+    "ui_texture": "Assets/generated/ui/candy_ui.png",
+    "accent": "#ff89c0",
+    "accent_soft": "#ffb968",
+    "panel_fill": "#31162f",
+    "panel_edge": "#ffe1f3",
+    "grid_glow": "#ff8fe2",
+    "particle_colors": ["#ff89c0", "#ffd26f", "#8ff7ff", "#ffffff"]
+  },
+  "gems": {
+    "label_key": "theme.gems",
+    "description_key": "theme.gems.desc",
+    "background": "Assets/generated/backgrounds/gems_bg.png",
+    "tile_dir": "Assets/generated/tiles/gems",
+    "ui_texture": "Assets/generated/ui/gems_ui.png",
+    "accent": "#67d8ff",
+    "accent_soft": "#13a6df",
+    "panel_fill": "#0f223b",
+    "panel_edge": "#b6efff",
+    "grid_glow": "#53d0ff",
+    "particle_colors": ["#53d0ff", "#93f5ff", "#cbfffd", "#ffffff"]
+  },
+  "modern": {
+    "label_key": "theme.modern",
+    "description_key": "theme.modern.desc",
+    "background": "Assets/generated/backgrounds/modern_bg.png",
+    "tile_dir": "Assets/generated/tiles/modern",
+    "ui_texture": "Assets/generated/ui/modern_ui.png",
+    "accent": "#7cffb8",
+    "accent_soft": "#2fd6b0",
+    "panel_fill": "#0d1622",
+    "panel_edge": "#b8ffe7",
+    "grid_glow": "#57ffc6",
+    "particle_colors": ["#57ffc6", "#e8fff7", "#69f2ff", "#fdff8a"]
+  }
+}
